@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>කුෂාන් එන්ටර්පයිසස් | Kushan Enterprises</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        header { background-color: #003366; color: white; padding: 25px; text-align: center; border-bottom: 5px solid #ffcc00; }
+        
+        /* Hero Section - Image Fix */
+        .hero { 
+            /* මෙහි url එක ඇතුළත ඇති නම ඔබ සතු ඡායාරූපයේ නමට සමාන විය යුතුය */
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('17757139472508127688723064634829.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat;
+            height: 500px; 
+            color: white; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 20px;
+        }
+
+        .btn-call { background-color: #ffcc00; color: #000; padding: 15px 35px; text-decoration: none; 
+                    font-weight: bold; border-radius: 50px; font-size: 1.3rem; margin-top: 25px; 
+                    transition: 0.3s; display: inline-block; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        .btn-call:hover { background-color: #e6b800; transform: scale(1.05); }
+
+        .section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+        .section-title { text-align: center; margin-bottom: 40px; color: #003366; font-size: 2rem; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .service-card { border: none; padding: 30px; border-radius: 15px; text-align: center; background: #fff; 
+                        box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+        .service-card i { font-size: 50px; color: #003366; margin-bottom: 15px; }
+
+        .contact-container { background: #f4f7f9; padding: 40px; border-radius: 20px; }
+        .contact-form label { font-weight: bold; display: block; margin-top: 15px; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; }
+        .btn-submit { background-color: #003366; color: white; border: none; padding: 15px; width: 100%; cursor: pointer; font-size: 1.1rem; border-radius: 8px; margin-top: 25px; transition: 0.3s; }
+        .btn-submit:hover { background-color: #002244; }
+
+        footer { background: #001a33; color: white; text-align: center; padding: 40px 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>කුෂාන් එන්ටර්පයිසස්</h1>
+    <p>ඉඩම් සැකසීමේ සහ ඉදිකිරීම් ක්ෂේත්‍රයේ විශ්වාසනීය සහකරු</p>
+</header>
+
+<div class="hero">
+    <h2>විශ්වාසනීය සහ කඩිනම් ඉඩම් සැකසීමේ සේවාව</h2>
+    <p>අපි නවීන JCB, බැකෝ සහ ටිපර් රථ භාවිතයෙන් සියලුම වැඩ කටයුතු වගකීමෙන් ඉටු කර දෙන්නෙමු.</p>
+    <a href="tel:0776666240" class="btn-call"><i class="fas fa-phone"></i> දැන්ම අමතන්න</a>
+</div>
+
+<div class="section">
+    <h2 class="section-title">අපගේ සේවාවන්</h2>
+    <div class="services-grid">
+        <div class="service-card"><i class="fas fa-mountain"></i><h3>ඉඩම් සැකසීම</h3><p>ඉදිකිරීම් සඳහා කැලෑ කැපීම සහ පස් මට්ටම් කිරීම.</p></div>
+        <div class="service-card"><i class="fas fa-truck-moving"></i><h3>පස් සැපයීම</h3><p>පස් කැපීම සහ ටිපර් රථ මගින් පස් ප්‍රවාහනය.</p></div>
+        <div class="service-card"><i class="fas fa-building"></i><h3>ගොඩනැගිලි ඉවත් කිරීම</h3><p>පරණ ගොඩනැගිලි ආරක්ෂිතව කඩා ඉවත් කිරීම.</p></div>
+        <div class="service-card"><i class="fas fa-tools"></i><h3>JCB & බැකෝ සේවා</h3><p>අත්තිවාරම්, වලවල් සහ කාණු කැපීම ඇතුළු සියලුම සේවා.</p></div>
+    </div>
+</div>
+
+<div class="section" id="contact">
+    <h2 class="section-title">අපට පණිවිඩයක් එවන්න</h2>
+    <div class="contact-container">
+        <form action="https://formspree.io/f/xvzvnrqo" method="POST">
+            
+            <label>ඔබේ නම (Your Name)</label>
+            <input type="text" name="name" placeholder="ඔබේ නම ඇතුළත් කරන්න" required>
+            
+            <label>දුරකථන අංකය (Phone Number)</label>
+            <input type="tel" name="phone" placeholder="07XXXXXXXX" required>
+            
+            <label>සේවාව අවශ්‍ය ප්‍රදේශය (Location)</label>
+            <input type="text" name="location" placeholder="නගරය ඇතුළත් කරන්න" required>
+            
+            <label>අවශ්‍ය සේවාව (Service Needed)</label>
+            <select name="service">
+                <option value="ඉඩම් සැකසීම">ඉඩම් සැකසීම සහ පිරිසිදු කිරීම</option>
+                <option value="පස් කැපීම">පස් කැපීම සහ ඉවත් කිරීම</option>
+                <option value="පස් සැපයීම">පස් සැපයීම</option>
+                <option value="ගොඩනැගිලි ඉවත් කිරීම">ගොඩනැගිලි කඩා ඉවත් කිරීම</option>
+                <option value="JCB/බැකෝ/ටිපර්">JCB / බැකෝ / ටිපර් සේවා</option>
+            </select>
+            
+            <label>ඔබේ පණිවිඩය (Message)</label>
+            <textarea name="message" rows="4" placeholder="ඔබේ අවශ්‍යතාවය මෙහි ලියන්න"></textarea>
+            
+            <input type="text" name="_gotcha" style="display:none">
+            <button type="submit" class="btn-submit">යොමු කරන්න (Submit)</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>අංක. 234/ඩී, සිරිනිවාස මාවත, මුල්ලේරියාව.</p>
+    <p>දුරකථන: 077 666 6240 / 077 471 9487</p>
+    <p>&copy; 2026 කුෂාන් එන්ටර්පයිසස්. සියලුම හිමිකම් ඇවිරිණි.</p>
+</footer>
+
+</body>
+</html>
